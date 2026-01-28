@@ -1,0 +1,19 @@
+#panier, #produits {
+    float: left;
+    width: 45%;
+    margin-right: 5%;
+  }
+  
+  .produit {
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+  
+  .produit img {
+    width: 100px;
+  }
+  
+  .produit:hover {
+    opacity: 0.7;
+  }
+  

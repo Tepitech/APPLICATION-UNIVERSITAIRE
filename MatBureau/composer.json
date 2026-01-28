@@ -1,0 +1,12 @@
+{
+    "name": "tepitech/mailer",
+    "authors": [
+        {
+            "name": "Patrice",
+            "email": "projetgestionnaireprojet@gmail.com"
+        }
+    ],
+    "require": {
+        "swiftmailer/swiftmailer": "^5.4"
+    }
+}

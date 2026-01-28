@@ -1,0 +1,134 @@
+
+:root{
+ --green:#27ae60;
+}*{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+}html{
+    font-size: 62.5%;
+    overflow-x:hidden ;
+    max-width: 1200px;
+      padding: 2rem;
+      margin: 0 auto;
+
+}.admin-product-form-container form{
+max-width: 50rem;
+margin:0 auto  ;
+padding: 2rem;
+border-radius: .5rem;
+background:rgb(237, 234, 234) ;
+
+}.admin-product-form-container form{
+  text-transform: uppercase;
+  color: black;
+  margin-bottom: 1rem;
+    text-align: center;
+    font-size: 2.5rem;
+}.admin-product-form-container form .box{
+    width:100%;
+     padding: 1.2rem 1.5rem;
+        font-size: 1.7rem;
+        margin: 1rem 0;
+       background:white ;
+       text-transform:none ;
+
+
+}.btn{
+    margin-top: 1rem;
+     display: block;
+     width: 100%;
+      cursor: pointer;
+       border-radius: .5rem;
+       margin: 1rem ;
+       font-size: 1.7rem;
+       padding: 1rem 2rem;
+       background: #070bd8; 
+       color: white;
+} .btn :hover{
+    background: rgb(8, 9, 8);
+}
+
+
+
+
+
+@media(max-width:991px)   {
+    html{
+        font-size:55%;
+    }
+}
+
+
+
+@media(max-width:450px)   {
+    html{
+        font-size:50%;
+    }
+}
+
+
+@media(max-width:350px)   {
+    html{
+        font-size:40%;
+    } 
+}
+
+
+
+@media(max-width:250px)   {
+    html{
+        font-size:30%;
+    } 
+}.message{
+    display: block;
+    background:gray  ;
+    padding:1.5rem;
+    color: red;
+    margin-bottom: 2rem;
+     text-align: center;
+     font-size: 1.7rem;
+}.table-container {
+    margin-top: 20px;
+    font-size: 2.1rem;
+
+}
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table-container th, .table-container td {
+    border: 2px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+.table-container th {
+    background-color: #f2f2f2;
+}
+.table-container tr:hover {
+    background-color: #f2f2f2;
+}
+.edit-icon, .delete-icon {
+    cursor: pointer;
+    margin-right: 10px;
+    font-size: 60px; /* Augmente la taille des icônes */
+}
+.edit-icon:hover, .delete-icon:hover {
+    color: blue;
+}
+.delete-icon:hover {
+    color: red;
+}
+.message {
+    display: block;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #f2f2f2;
+    border: 1px solid #ccc;
+    color: #333;
+}
